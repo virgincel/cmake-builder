@@ -1,0 +1,34 @@
+# Build output
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+
+# Editors and IDEs
+.vs/
+.vscode/
+.idea/
+.cache/
+.qtcreator/
+CMakeLists.txt.user*
+CMakeUserPresets.json
+compile_commands.json
+*.swp
+*~
+
+# Files made by CMake Builder itself, if it is run on this folder
+cmakebuilder.user.json
+CMakeLists.txt.bak*
+
+# Obsidian: keep the notes, not the window layout
+vault/.obsidian/workspace*.json
+vault/.trash/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Markdown files (notes and documents)
+*.md
+!README.md
+/vault/
